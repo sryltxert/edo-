@@ -170,63 +170,7 @@
         </ul>
       </aside>
     </div>
-
-    <section id="quiz" class="card">
-      <h2>Sorular</h2>
-      <div class="quiz" id="quizbox">
-        <div class="q">
-          <label>1) Sagu hangi tür edebî işleve sahiptir?</label><br>
-          <select id="q1">
-            <option value="">-- Seçin --</option>
-            <option value="a">Aşk temalı eğlence şiiri</option>
-            <option value="b">Ölen kişi için söylenen ağıt</option>
-            <option value="c">Siyasetname türü</option>
-          </select>
-        </div>
-        <div class="q">
-          <label>2) Aşağıdakilerden hangisi geçiş dönemi eseridir?</label><br>
-          <select id="q2">
-            <option value="">-- Seçin --</option>
-            <option value="a">Orhun Yazıtları</option>
-            <option value="b">Modern roman</option>
-            <option value="c">Günlük yazısı</option>
-          </select>
-        </div>
-        <div class="q">
-          <label>3) “Uzun yol” ifadesi hangi tamlama türüne örnektir?</label><br>
-          <select id="q3">
-            <option value="">-- Seçin --</option>
-            <option value="a">Belirtili isim tamlaması</option>
-            <option value="b">Sıfat tamlaması</option>
-            <option value="c">Zincirleme isim tamlaması</option>
-          </select>
-        </div>
-        <div style="display:flex;gap:.5rem;align-items:center;margin-top:.75rem">
-          <button class="btn primary" onclick="checkAnswers()">Cevapla</button>
-          <button class="btn" onclick="resetQuiz()">Sıfırla</button>
-          <div id="result" style="margin-left:1rem;color:var(--accent)"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">Bu sayfa ders notu amaçlıdır.</div>
-  </footer>
-
-  <script>
-    function checkAnswers(){
-      let score=0;let total=3;let r=document.getElementById('result');
-      const a1=document.getElementById('q1').value;
-      const a2=document.getElementById('q2').value;
-      const a3=document.getElementById('q3').value;
-      if(a1==='b') score++;
-      if(a2==='a') score++;
-      if(a3==='b') score++;
-      if(a1===''||a2===''||a3===''){r.textContent='Lütfen tüm soruları cevaplayın.';return;}
-      r.textContent=`Doğru: ${score} / ${total}`;
-    }
-    function resetQuiz(){document.getElementById('q1').value='';document.getElementById('q2').value='';document.getElementById('q3').value='';document.getElementById('result').textContent='';}
-  </script>
 </body>
+  
 </html>
+
